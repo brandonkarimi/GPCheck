@@ -134,3 +134,7 @@ Ad-funded publishers (news, lifestyle, health) mostly declare an opt-out and red
 - **The sample is hand-drawn.** Sites come from a candidate list of well-known US consumer sites ranked by Tranco, not a random draw from the web.
 - **Policy text is read by keyword.** Policies split across pages or worded unusually can be misclassified.
 - **No verdict is a legal conclusion.** Whether a site is a covered business, and whether a given request is a sale or sharing, are outside what this tool can determine.
+
+---
+
+See also: [Methodology](METHODOLOGY.md) · [30-site pilot](PILOT.md)

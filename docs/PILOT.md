@@ -49,3 +49,7 @@ Across the 17 sites with a verdict:
 - Thirty sites is too few for the per-category table or the intervals to mean much.
 - Nothing has been checked by hand.
 - The 13 inconclusive sites are not a random subset: large retailers and travel sites are over-represented, so the verdict shares above describe sites without aggressive bot protection.
+
+---
+
+See also: [Methodology](METHODOLOGY.md) · [500-site study](RESULTS.md)

@@ -39,8 +39,25 @@ To break verdicts down by site category, pass a `site,category` CSV:
 gpcheck analyze --categories data/sites/sample_categories.csv
 ```
 
-How it works: [docs/METHODOLOGY.md](docs/METHODOLOGY.md)
+To classify trackers and cookies with the full public lists rather than the built-in seed lists, download them once; `gpcheck analyze` loads them from `data/lists/` automatically:
 
-Results of the 500-site study: [docs/RESULTS.md](docs/RESULTS.md)
+```bash
+gpcheck lists                         # DuckDuckGo Tracker Radar, Disconnect, Open Cookie Database
+```
 
-Pilot results on 30 sites: [docs/PILOT.md](docs/PILOT.md)
+Every command has more options (conditions, runs, workers, dwell time, screenshots); see `gpcheck <command> --help`.
+
+## Development
+
+```bash
+make test                             # pytest
+make lint                             # ruff
+```
+
+CI runs both on every push and pull request.
+
+## Documentation
+
+- [docs/METHODOLOGY.md](docs/METHODOLOGY.md): how it works, the experimental conditions and the verdicts
+- [docs/RESULTS.md](docs/RESULTS.md): results of the 500-site study
+- [docs/PILOT.md](docs/PILOT.md): pilot results on 30 sites

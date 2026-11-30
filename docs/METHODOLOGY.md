@@ -163,3 +163,7 @@ Output is JSONL (raw visits), CSV, a DuckDB database and a Markdown report.
 - Longitudinal re-crawls after enforcement actions.
 - Repeating the crawl from states with and without an opt-out-signal law, to test whether sites honor GPC only where they must.
 - Decoding GPP strings fully, and identifying which event types (page views vs. purchases) still flow.
+
+---
+
+Results: [500-site study](RESULTS.md) · [30-site pilot](PILOT.md)
