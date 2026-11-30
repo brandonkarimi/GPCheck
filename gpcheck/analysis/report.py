@@ -12,8 +12,17 @@ import pandas as pd
 
 from ..classify.domains import etld1, host_of
 from ..classify.policy import CLAIM_TEXT, says_vs_does
-from .metrics import (Classifier, blocked_reason, load_records, paired_stats, site_verdicts, vantage_comparison,
-                      vendor_persistence, vendor_propagation, wilson)
+from .metrics import (
+    Classifier,
+    blocked_reason,
+    load_records,
+    paired_stats,
+    site_verdicts,
+    vantage_comparison,
+    vendor_persistence,
+    vendor_propagation,
+    wilson,
+)
 
 VERDICT_TEXT = {
     "honors": "Declares an opt-out and tracking drops",

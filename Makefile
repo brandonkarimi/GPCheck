@@ -2,7 +2,7 @@ SITES ?= data/sites/sample.txt
 RUNS ?= 3
 OUT ?= results/crawl.jsonl
 
-.PHONY: install test selftest check lists crawl analyze
+.PHONY: install test lint selftest check lists crawl analyze
 
 install:
 	pip install -e ".[dev]"
@@ -10,6 +10,9 @@ install:
 
 test:
 	pytest -q
+
+lint:
+	ruff check gpcheck tests
 
 selftest:
 	gpcheck selftest

@@ -9,11 +9,17 @@ from .analysis.metrics import Classifier, load_records
 from .analysis.report import analyze
 from .classify.cookies import seed_cookie_db
 from .classify.trackers import build_tracker_list
-from .config import parse_conditions, CrawlConfig
+from .config import CrawlConfig, parse_conditions
 from .crawler.policy import check_policies
 from .crawler.runner import crawl
-from .fixtures.server import (EXPECTED_GPC, EXPECTED_POLICY, EXPECTED_PROPAGATION, EXPECTED_REJECT, RESOLVER_ARG,
-                              FixtureServer)
+from .fixtures.server import (
+    EXPECTED_GPC,
+    EXPECTED_POLICY,
+    EXPECTED_PROPAGATION,
+    EXPECTED_REJECT,
+    RESOLVER_ARG,
+    FixtureServer,
+)
 
 
 def run_selftest(out: str | Path, chromium: str | None = None, dwell: float = 1.0,
