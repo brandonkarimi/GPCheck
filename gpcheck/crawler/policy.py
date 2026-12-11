@@ -75,9 +75,13 @@ async def check_policies(sites: list[str], cfg: CrawlConfig, out: str | Path,
     """Write one JSON line per site. Re-running resumes: sites already in the file are skipped."""
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    done = set()
+    done: set[str] = set()
     if out.exists():
-        done = {json.loads(line)["site"] for line in out.read_text(encoding="utf-8").splitlines() if line.strip()}
+        for line in out.read_text(encoding="utf-8").splitlines():
+            try:
+                done.add(json.loads(line)["site"])
+            except (json.JSONDecodeError, KeyError, TypeError):
+                continue  # blank or half-written line from an interrupted run
     sem = asyncio.Semaphore(cfg.workers)
     lock = asyncio.Lock()
     async with async_playwright() as pw:

@@ -15,15 +15,22 @@ from ..config import Condition, CrawlConfig
 from .browser import launch
 from .visit import visit_site
 
+_HEADER_FIELDS = {"rank", "domain", "site", "url"}
+
 
 def load_sites(path: str | Path) -> list[str]:
     """One site per line (domain or URL). CSV lines like 'rank,domain' are accepted too."""
     sites: list[str] = []
-    for line in Path(path).read_text(encoding="utf-8").splitlines():
+    for line in Path(path).read_text(encoding="utf-8-sig").splitlines():
         line = line.strip()
-        if not line or line.startswith("#") or line.lower().startswith(("rank,", "domain", "url")):
+        if not line or line.startswith("#"):
             continue
-        sites.append(line.split(",")[-1].strip())
+        fields = [f.strip().lower() for f in line.split(",")]
+        if set(fields) <= _HEADER_FIELDS:  # a header row such as "rank,domain"; not a site like urlscan.io
+            continue
+        site = line.split(",")[-1].strip()
+        if site:
+            sites.append(site)
     return list(dict.fromkeys(sites))
 
 
@@ -39,17 +46,22 @@ def lookup_geo(timeout: float = 10.0) -> dict | None:
         return None
 
 
-def _done(out: Path) -> set[tuple[str, str, int]]:
+def _done(out: Path) -> tuple[set[tuple[str, str, int]], dict[tuple[str, int], list[str]]]:
+    """Visits already in the output file, plus the internal pages each (site, run) used,
+    so a resumed round keeps visiting the same pages under every condition."""
+    done: set[tuple[str, str, int]] = set()
+    subpages: dict[tuple[str, int], list[str]] = {}
     if not out.exists():
-        return set()
-    done = set()
+        return done, subpages
     for line in out.read_text(encoding="utf-8").splitlines():
         try:
             r = json.loads(line)
             done.add((r["site"], r["condition"], r["run"]))
-        except (json.JSONDecodeError, KeyError):
+        except (json.JSONDecodeError, KeyError, TypeError):
             continue
-    return done
+        if r.get("status") == "ok":
+            subpages.setdefault((r["site"], r["run"]), r.get("subpages") or [])
+    return done, subpages
 
 
 async def crawl(sites: list[str], conditions: list[Condition], runs: int, cfg: CrawlConfig,
@@ -61,7 +73,7 @@ async def crawl(sites: list[str], conditions: list[Condition], runs: int, cfg: C
     """
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    done = _done(out)
+    done, prior_subpages = _done(out)
     lock = asyncio.Lock()
     sem = asyncio.Semaphore(cfg.workers)
 
@@ -71,7 +83,7 @@ async def crawl(sites: list[str], conditions: list[Condition], runs: int, cfg: C
         async def site_round(site: str, run: int) -> None:
             order = list(conditions)
             random.Random(f"{seed}:{site}:{run}").shuffle(order)
-            subpages: list[str] | None = None
+            subpages: list[str] | None = prior_subpages.get((site, run))
             async with sem:
                 for position, cond in enumerate(order):
                     if (site, cond.name, run) in done:

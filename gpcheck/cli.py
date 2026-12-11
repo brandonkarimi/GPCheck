@@ -34,6 +34,8 @@ def _load_site_list(sites: Path, limit: int) -> list[str]:
     """Read a site list, apply --limit, and stop with a clear message if nothing is left to visit."""
     from .crawler.runner import load_sites
 
+    if limit < 0:
+        _fail("--limit must be 0 (all sites) or more")
     site_list = load_sites(sites)
     if limit:
         site_list = site_list[:limit]
@@ -70,6 +72,10 @@ def crawl(
         _fail("--runs must be at least 1")
     if workers < 1:
         _fail("--workers must be at least 1")
+    if dwell < 0:
+        _fail("--dwell cannot be negative")
+    if subpages < 0:
+        _fail("--subpages cannot be negative")
     site_list = _load_site_list(sites, limit)
     try:
         conds = parse_conditions(conditions)
@@ -142,6 +148,8 @@ def policy(
     """Record each site's opt-out link and what its privacy policy says about GPC."""
     from .crawler.policy import check_policies
 
+    if workers < 1:
+        _fail("--workers must be at least 1")
     site_list = _load_site_list(sites, limit)
     asyncio.run(check_policies(site_list, _cfg(0, 0, workers, headful, chromium, None), out, log=typer.echo))
     typer.echo(f"Wrote {out}; `gpcheck analyze` will pick it up.")
@@ -193,6 +201,8 @@ def sites(
 
     from .lists import build_site_list, fetch_tranco
 
+    if n < 1:
+        _fail("--n must be at least 1")
     tranco = Path("data/sites/tranco_top1000000.csv")
     if not tranco.exists():
         typer.echo("Downloading the Tranco list...")
