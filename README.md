@@ -6,7 +6,7 @@ Checks whether websites honor the Global Privacy Control (GPC) opt-out signal re
 
 **[View the interactive results dashboard →](https://brandonkarimi.github.io/GPCheck/)**
 
-The dashboard walks through the 500-site study in six short steps. It shows what each site did when GPC was on, how much tracking dropped, whether privacy-policy promises matched behavior, which tracking companies kept loading, whether the opt-out was passed on to trackers, and how results differ by type of site. Hover any bar for details, switch views with the toggles, and open the data table under each chart. It works in light and dark mode. The full write-up is in [docs/RESULTS.md](docs/RESULTS.md).
+A one-page summary of the 500-site study: how many sites cut tracking when GPC is on, how much tracking remains, which sites break their own privacy promises, and which ad companies keep loading. Hover any bar for the numbers. Full tables are in [docs/RESULTS.md](docs/RESULTS.md).
 
 ## Setup
 
