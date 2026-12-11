@@ -2,6 +2,37 @@
 
 Checks whether websites honor the Global Privacy Control (GPC) opt-out signal required by California's CCPA. It crawls sites with GPC off and on and compares trackers, tracking cookies and declared opt-out status.
 
+## Results at a glance
+
+From the 500-site study, crawled from California in November 2026. Full tables, confidence intervals and limitations are in [docs/RESULTS.md](docs/RESULTS.md).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/verdicts-dark.svg">
+  <img alt="Verdicts for 500 sites: 196 honor GPC, 71 reduce tracking without declaring, 11 have no tracking, 47 declare an opt-out without reducing tracking, 39 ignore GPC, 136 inconclusive." src="docs/figures/verdicts-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/tracking-dark.svg">
+  <img alt="Mean tracker domains per site fall from 84.4 to 44.0 with GPC on (48% fewer); tracking cookies fall from 176.9 to 60.3 (66% fewer)." src="docs/figures/tracking-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/policy-dark.svg">
+  <img alt="Of 141 sites whose policy commits to honoring GPC, tracking dropped on 116 and did not drop on 25. Of 203 sites with no commitment, tracking dropped on 144 and did not drop on 59." src="docs/figures/policy-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/vendors-dark.svg">
+  <img alt="Share of sites where a vendor still loads with GPC on: Google 95%, Amazon 74%, Adobe 73%, PubMatic 69%, Magnite 67%, The Trade Desk 66%, Index Exchange 64%, Microsoft 62%, LiveRamp 62%, Tapad 59%, Meta 29%." src="docs/figures/vendors-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/categories-dark.svg">
+  <img alt="Verdicts by site category. Lifestyle, health and news sites mostly honor GPC; retail, automotive, real estate and travel are largely inconclusive because bot protection blocked the crawler." src="docs/figures/categories-light.svg">
+</picture>
+
+The verdicts are automated and have not been checked by hand. The figures are drawn from the published numbers by `python docs/figures/make_figures.py`.
+
 ## Setup
 
 ```bash

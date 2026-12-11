@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif' role="img">
+  <title>Privacy policy claims vs measured behavior</title>
+  <desc>Policy commits to honoring GPC: tracking dropped on 116, did not drop on 25; No commitment in policy: tracking dropped on 144, did not drop on 59</desc>
+  <text x="0.0" y="20.0" font-size="16" fill="#efefef" text-anchor="start" font-weight="600">Nearly 1 in 5 sites that promise to honor GPC showed no drop in tracking</text>
+  <text x="0.0" y="40.0" font-size="13" fill="#9c9c9c" text-anchor="start" font-weight="400">344 sites with both a readable policy and a measured verdict</text>
+  <rect x="0.0" y="57.0" width="10.0" height="10.0" rx="2" fill="#338ced"/>
+  <text x="16.0" y="66.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">Tracking dropped with GPC</text>
+  <rect x="186.0" y="57.0" width="10.0" height="10.0" rx="2" fill="#e76624"/>
+  <text x="202.0" y="66.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">No drop beyond run-to-run noise</text>
+  <text x="218.0" y="103.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">Policy commits to honoring GPC</text>
+  <rect x="230.0" y="86.0" width="284.7" height="26.0" rx="0" fill="#338ced"/>
+  <path d="M516.7,86.0 h56.6 a4,4 0 0 1 4,4 v18.0 a4,4 0 0 1 -4,4 h-56.6 z" fill="#e76624"/>
+  <text x="238.0" y="103.5" font-size="12" fill="#ffffff" text-anchor="start" font-weight="600">116 (82%)</text>
+  <text x="585.3" y="103.5" font-size="12" fill="#efefef" text-anchor="start" font-weight="600">25 (18%)</text>
+  <text x="218.0" y="147.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">No commitment in policy</text>
+  <rect x="230.0" y="130.0" width="353.7" height="26.0" rx="0" fill="#338ced"/>
+  <path d="M585.7,130.0 h140.3 a4,4 0 0 1 4,4 v18.0 a4,4 0 0 1 -4,4 h-140.3 z" fill="#e76624"/>
+  <text x="238.0" y="147.5" font-size="12" fill="#ffffff" text-anchor="start" font-weight="600">144 (71%)</text>
+  <text x="593.7" y="147.5" font-size="12" fill="#ffffff" text-anchor="start" font-weight="600">59 (29%)</text>
+  <text x="0.0" y="192.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">A policy match is keyword-based and no site was checked by hand.</text>
+</svg>

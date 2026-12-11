@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="406" viewBox="0 0 760 406" font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif' role="img">
+  <title>Vendor persistence with GPC on</title>
+  <desc>Share of sites where a vendor that loads with GPC off still loads with GPC on: Google 95%; Amazon 74%; Adobe 73%; PubMatic 69%; Magnite 67%; The Trade Desk 66%; Index Exchange 64%; Microsoft 62%; LiveRamp 62%; Tapad 59%; Meta 29%</desc>
+  <line x1="150.0" y1="58.0" x2="150.0" y2="344.0" stroke="#c2c2c2" stroke-width="1"/>
+  <text x="150.0" y="360.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0%</text>
+  <line x1="385.0" y1="58.0" x2="385.0" y2="344.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="385.0" y="360.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">50%</text>
+  <line x1="620.0" y1="58.0" x2="620.0" y2="344.0" stroke="#e7e7e7" stroke-width="1"/>
+  <text x="620.0" y="360.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">100%</text>
+  <text x="0.0" y="20.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Most ad-tech vendors keep loading after the opt-out</text>
+  <text x="0.0" y="40.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Of sites where the vendor loads with GPC off, share where it still loads with GPC on</text>
+  <text x="138.0" y="76.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Google</text>
+  <path d="M150.0,64.0 h441.6 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-441.6 z" fill="#257de0"/>
+  <text x="603.6" y="76.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">95%</text>
+  <text x="631.5" y="76.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">329 of 347 sites</text>
+  <text x="138.0" y="102.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Amazon</text>
+  <path d="M150.0,90.0 h343.9 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-343.9 z" fill="#257de0"/>
+  <text x="505.9" y="102.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">74%</text>
+  <text x="533.7" y="102.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">151 of 204 sites</text>
+  <text x="138.0" y="128.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Adobe</text>
+  <path d="M150.0,116.0 h339.8 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-339.8 z" fill="#257de0"/>
+  <text x="501.8" y="128.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">73%</text>
+  <text x="529.6" y="128.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">158 of 216 sites</text>
+  <text x="138.0" y="154.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">PubMatic</text>
+  <path d="M150.0,142.0 h319.1 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-319.1 z" fill="#257de0"/>
+  <text x="481.1" y="154.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">69%</text>
+  <text x="509.0" y="154.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">132 of 192 sites</text>
+  <text x="138.0" y="180.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Magnite</text>
+  <path d="M150.0,168.0 h309.3 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-309.3 z" fill="#257de0"/>
+  <text x="471.3" y="180.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">67%</text>
+  <text x="499.2" y="180.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">134 of 201 sites</text>
+  <text x="138.0" y="206.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">The Trade Desk</text>
+  <path d="M150.0,194.0 h305.6 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-305.6 z" fill="#257de0"/>
+  <text x="467.6" y="206.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">66%</text>
+  <text x="495.4" y="206.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">137 of 208 sites</text>
+  <text x="138.0" y="232.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Index Exchange</text>
+  <path d="M150.0,220.0 h298.3 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-298.3 z" fill="#257de0"/>
+  <text x="460.3" y="232.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">64%</text>
+  <text x="488.2" y="232.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">128 of 199 sites</text>
+  <text x="138.0" y="258.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Microsoft</text>
+  <path d="M150.0,246.0 h289.8 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-289.8 z" fill="#257de0"/>
+  <text x="451.8" y="258.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">62%</text>
+  <text x="479.6" y="258.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">160 of 256 sites</text>
+  <text x="138.0" y="284.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">LiveRamp</text>
+  <path d="M150.0,272.0 h286.7 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-286.7 z" fill="#257de0"/>
+  <text x="448.7" y="284.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">62%</text>
+  <text x="476.6" y="284.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">120 of 194 sites</text>
+  <text x="138.0" y="310.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Tapad</text>
+  <path d="M150.0,298.0 h273.2 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-273.2 z" fill="#257de0"/>
+  <text x="435.2" y="310.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">59%</text>
+  <text x="463.0" y="310.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">115 of 195 sites</text>
+  <text x="138.0" y="336.5" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Meta</text>
+  <path d="M150.0,324.0 h134.2 a4,4 0 0 1 4,4 v8.0 a4,4 0 0 1 -4,4 h-134.2 z" fill="#257de0"/>
+  <text x="296.2" y="336.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">29%</text>
+  <text x="324.1" y="336.5" font-size="12" fill="#666666" text-anchor="start" font-weight="400">55 of 187 sites</text>
+</svg>
